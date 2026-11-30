@@ -9,7 +9,8 @@
 Проверка из корня репозитория без внешних запросов:
 
 ```sh
-node --test n8n/parse-and-validate.test.mjs
+npm install
+npm test
 ```
 
 Контракт фронтенда описан в [README.md](../README.md).

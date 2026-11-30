@@ -1,0 +1,10 @@
+{
+  "name": "ai-lead-analyzer",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
