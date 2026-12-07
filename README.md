@@ -4,6 +4,10 @@
 
 **Стек:** Vue 3 · TypeScript · n8n · GigaChat · Google Sheets · Telegram Bot API.
 
+## Интерфейс
+
+![Интерфейс AI Lead Analyzer](frontend/src/assets/demo-preview.png)
+
 ## Запуск
 
 Нужен Node.js 20.19+ (или совместимая версия 22.12+).
